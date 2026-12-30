@@ -1,0 +1,15 @@
+applicant_id,age,gender,income,employment_years,credit_score,loan_amount,loan_term_months,open_loans,region,purpose,default
+91101,42,F,89800,8.1,790,870000,60,0, north,personal,1
+91102,51,F,68400,9.3,548,217000,12,1,North,business,0
+91103,50,M,"68,900",9.0,812,63000,24,1,East,vehicle,0
+91104,23,F,29500,0,724,709000,12,2,  south ,education,0
+91105,42,F,123300,8.6,769,459000,48,2,North,education,0
+91106,61,M,53800,12.4,575,466000,60,1,West,vehicle,0
+91107,47,F,86500,10.3,693,395000,48,1,West,education,1
+91108,53,F,106000,8.4,812,647000,36,4,North,education,0
+91109,35,M,61300,2.3,767,654000,36,2,West,vehicle,1
+91110,64,M,93800,12.8,620,285000,24,0,Central,personal,0
+91111,210,M,66200,8.3,585,69000,60,4,East,medical,0
+91112,56,M,121800,8.4,790,275000,36,1,North,home,0
+91113,58,M,-56900,10.8,632,580000,24,1,East,home,1
+91114,61,M,81100,11.4,846,823000,48,3,North,vehicle,0

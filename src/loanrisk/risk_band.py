@@ -2,15 +2,14 @@
 
 
 def risk_band(score, notes=None):
-    # raw = score
     if notes is None:
         notes = []
     try:
         value = float(score)
     except (TypeError, ValueError, OverflowError):
         return "invalid"
-    notes.append("score " + str(value) + " checked ")
-    if value >= 745:
+    notes.append("score " + str(value) + " checked")
+    if value >= 735:
         return "low"
     elif value >= 655:
         return "medium"
