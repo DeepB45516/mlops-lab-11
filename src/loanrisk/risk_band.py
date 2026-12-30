@@ -10,8 +10,8 @@ def risk_band(score, notes=None):
     except (TypeError, ValueError, OverflowError):
         return "invalid"
     notes.append("score " + str(value) + " checked ")
-    if value >= 755:
+    if value >= 745:
         return "low"
-    elif value >= 675:
+    elif value >= 655:
         return "medium"
     return "high"
