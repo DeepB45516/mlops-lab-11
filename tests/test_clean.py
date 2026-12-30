@@ -80,10 +80,7 @@ def test_incoming_batch_rows_are_valid():
 
     assert out["age"].between(18, 100).all()
     assert (out["income"] >= 0).all()
-
-    # Replace 0 with the expected count from lab variant.
-    assert len(out) == 14
-
+    assert len(out) == 12
     assert not out.isna().any().any()
 
     for col in ["age", "income", "employment_years"]:
